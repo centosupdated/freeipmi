@@ -2,7 +2,7 @@
 # Copyright (c) 2003 FreeIPMI Core Team
 
 Name:             freeipmi
-Version:          1.6.6
+Version:          1.6.8
 Release:          1%{?dist}
 Summary:          IPMI remote console and system management software
 License:          GPLv3+
@@ -353,6 +353,9 @@ fi
 %dir %{_localstatedir}/cache/ipmiseld
 
 %changelog
+* Mon Jun 28 2021 Pavel Cahyna <pcahyna@redhat.com> - 1.6.8-1
+- New upstream release 1.6.8 (#1923042)
+
 * Wed Nov 18 2020 Josef Ridky <jridky@redhat.com> - 1.6.6-1
 - New upstream release 1.6.6 (#1861627)
 
