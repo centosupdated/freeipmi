@@ -2,8 +2,8 @@
 # Copyright (c) 2003 FreeIPMI Core Team
 
 Name:             freeipmi
-Version:          1.6.7
-Release:          3%{?dist}
+Version:          1.6.9
+Release:          1%{?dist}
 Summary:          IPMI remote console and system management software
 License:          GPLv3+
 URL:              http://www.gnu.org/software/freeipmi/
@@ -342,6 +342,10 @@ rm -frv %{buildroot}%{_initrddir} %{buildroot}%{_sysconfdir}/init.d
 %dir %{_localstatedir}/cache/ipmiseld
 
 %changelog
+* Mon Feb  7 2022 Pavel Cahyna <pcahyna@redhat.com> - 1.6.9-1
+- Update to 1.6.9
+  Resolves: rhbz#1876409
+
 * Mon Aug 09 2021 Mohan Boddu <mboddu@redhat.com> - 1.6.7-3
 - Rebuilt for IMA sigs, glibc 2.34, aarch64 flags
   Related: rhbz#1991688
